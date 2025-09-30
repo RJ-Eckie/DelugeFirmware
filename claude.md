@@ -1,5 +1,11 @@
 # Deluge Firmware - Developer Notes
 
+## Instructions for Claude
+
+**IMPORTANT**: The user does NOT want time estimates, time management, scheduling estimates, or duration projections in any responses. Focus only on technical content.
+
+---
+
 ## Overview
 
 **Deluge Community Firmware** - Open-source firmware for the Synthstrom Audible Deluge, a portable sequencer, synthesizer, and sampler.
